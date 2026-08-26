@@ -6,6 +6,7 @@ import OneProblem from './components/OneProblem';
 import EyeContactReport from './components/EyeContactReport';
 import WhatIThink from './components/WhatIThink';
 import FinalSection from './components/FinalSection';
+import MoodFixSection from './components/MoodFixSection';
 import Footer from './components/Footer';
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
         <EyeContactReport />
         <WhatIThink />
         <FinalSection />
+        <MoodFixSection />
         <Footer />
       </main>
     </div>
